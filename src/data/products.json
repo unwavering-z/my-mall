@@ -1,18 +1,17 @@
 {
   "festival": {
-  "name": "2026月满中秋",
-  "targetDate": "2026-09-26",
+  "name": "2027羊帆起航",
+  "targetDate": "2027-02-06",
   "themeColor": "#E15501"
   },
   "brands": [
-    { "id": "yuebing", "name": "品牌月饼", "slug": "index" },
-    
-    { "id": "ganen", "name": "感恩册", "slug": "ganen" },
+    { "id": "ganen", "name": "感恩册", "slug": "index" },
     { "id": "yuexiang", "name": "悦享册", "slug": "yuexiang" },
     { "id": "jixiang", "name": "集祥礼", "slug": "jixiang" },
     { "id": "fuli", "name": "福礼", "slug": "fuli" },
     { "id": "zhongyi", "name": "中意礼", "slug": "zhongyili" },
-    { "id": "dazhaxie", "name": "金秋蟹礼", "slug": "dazhaxxie" },
+    { "id": "kace", "name": "优选卡册", "slug": "kace" },
+    { "id": "nianhuo", "name": "品牌年货", "slug": "nianhuo" },   
     { "id": "jgls", "name": "坚果零食", "slug": "jgls" },
     { "id": "shengxian", "name": "生鲜熟食", "slug": "shengxian" },
     { "id": "mmly", "name": "米面粮油", "slug": "mmly" }
@@ -20,220 +19,153 @@
   ],
   "items": [
     {
-      "brandId": "yuebing",
-      "name": "香港美心",
-      "price": "168-498元",
-      "image": "/images/yuebing/mx.png",
-      "detail": "mx"
+      "brandId": "kace",
+      "name": "中星卡",
+      "price": "200-5000元支持定制面值",
+      "image": "/images/kace/dzsc.png",
+      "detail": "dzsc"
     },
+    
     {
-      "brandId": "yuebing",
-      "name": "星巴克",
-      "price": "198元",
-      "image": "/images/yuebing/xbk.png",
-      "detail": "xbk"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "哈根达斯",
-      "price": "318-999元",
-      "image": "/images/yuebing/hgds.png",
-      "detail": "hgds"
+      "brandId": "kace",
+      "name": "年味好礼卡",
+      "price": "200-1000元",
+      "image": "/images/kace/nwhl.png",
+      "detail": "nwhl"
     },
 
     {
-      "brandId": "yuebing",
-      "name": "元祖",
-      "price": "188-490元",
-      "image": "/images/yuebing/yz.png",
-      "detail": "yz"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "迪士尼",
-      "price": "79.8-498元",
-      "image": "/images/yuebing/dsn.png",
-      "detail": "dsn"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "故宫朕的心意",
-      "price": "169-528元",
-      "image": "/images/yuebing/gg.png",
-      "detail": "gg"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "榴芒一刻",
-      "price": "79.8-398元",
-      "image": "/images/yuebing/lmyk.png",
-      "detail": "lmyk"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "锋味派",
-      "price": "188-498元",
-      "image": "/images/yuebing/fwp.png",
-      "detail": "fwp"
-    },
-    
-    
-    {
-      "brandId": "yuebing",
-      "name": "香港锦华",
-      "price": "68-398元",
-      "image": "/images/yuebing/jh.png",
-      "detail": "jh"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "半岛",
-      "price": "128-1088元",
-      "image": "/images/yuebing/bd.png",
-      "detail": "bd"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "稻香村",
-      "price": "68-488元",
-      "image": "/images/yuebing/dxc.png",
-      "detail": "dxc"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "荣诚月饼",
-      "price": "68-398元",
-      "image": "/images/yuebing/rc.png",
-      "detail": "rc"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "元朗荣华",
-      "price": "110-499元",
-      "image": "/images/yuebing/ylrh.png",
-      "detail": "ylrh"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "广州酒家",
-      "price": "68-398元",
-      "image": "/images/yuebing/gzjj.png",
-      "detail": "gzjj"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "紫光园",
-      "price": "68-258元",
-      "image": "/images/yuebing/zgy.png",
-      "detail": "zgy"
-    },
-    {
-      "brandId": "yuebing",
-      "name": "立家",
-      "price": "88-468元",
-      "image": "/images/yuebing/lj.png",
-      "detail": "lj"
-    },
-    
-    
-    {
-      "brandId": "yuebing",
-      "name": "荃盛",
-      "price": "108-468元",
-      "image": "/images/yuebing/qs.png",
-      "detail": "qs"
+      "brandId": "kace",
+      "name": "米面粮油卡",
+      "price": "158-588元",
+      "image": "/images/kace/mmlyk.png",
+      "detail": "mmlyk"
     },
     
     {
-      "brandId": "yuebing",
-      "name": "三只松鼠",
-      "price": "78-268元",
-      "image": "/images/yuebing/szss.png",
-      "detail": "szss"
+      "brandId": "kace",
+      "name": "生鲜卡",
+      "price": "298-2198元",
+      "image": "/images/kace/sxk.png",
+      "detail": "sxk"
+    },
+
+    {
+      "brandId": "kace",
+      "name": "盒马二选一",
+      "price": "398-2098元",
+      "image": "/images/kace/hm2-1.png",
+      "detail": "hm2-1"
     },
     
+
     {
-      "brandId": "yuebing",
-      "name": "良品铺子",
-      "price": "68-398元",
-      "image": "/images/yuebing/lppz.png",
-      "detail": "lppz"
-    },
-   {
-      "brandId": "yuebing",
-      "name": "大董",
-      "price": "228-498元",
-      "image": "/images/yuebing/dd.png",
-      "detail": "dd"
-    },
-        
-    {
-      "brandId": "yuebing",
-      "name": "鲜品屋",
-      "price": "39-498元",
-      "image": "/images/yuebing/xpw.png",
-      "detail": "xpw"
+      "brandId": "kace",
+      "name": "盒马生鲜组合",
+      "price": "498-1698元",
+      "image": "/images/kace/hmzh.png",
+      "detail": "hmzh"
     },
     {
-      "brandId": "yuebing",
+      "brandId": "nianhuo",
+      "name": "徐福记",
+      "price": "55-130元",
+      "image": "/images/nianhuo/xfj.png",
+      "detail": "xfj"
+    },
+    {
+      "brandId": "nianhuo",
+      "name": "旺旺",
+      "price": "49-218元",
+      "image": "/images/nianhuo/www.png",
+      "detail": "www"
+    },
+    {
+      "brandId": "nianhuo",
+      "name": "歌帝梵",
+      "price": "148-699元",
+      "image": "/images/nianhuo/gdf.png",
+      "detail": "gdf2"
+    },
+
+    {
+      "brandId": "nianhuo",
+      "name": "半岛酒店",
+      "price": "238-738元",
+      "image": "/images/nianhuo/bdjd.png",
+      "detail": "bdjd"
+    },
+
+    {
+      "brandId": "nianhuo",
+      "name": "德芙",
+      "price": "99-219元",
+      "image": "/images/nianhuo/df1.png",
+      "detail": "df1"
+    },
+    
+
+    {
+      "brandId": "nianhuo",
+      "name": "星巴克限定&山姆",
+      "price": "158-598元",
+      "image": "/images/nianhuo/xs.png",
+      "detail": "xs"
+    },
+    {
+      "brandId": "nianhuo",
+      "name": "咖世家COSTA",
+      "price": "108-368元",
+      "image": "/images/nianhuo/costa.png",
+      "detail": "costa"
+    },
+
+    {
+      "brandId": "nianhuo",
+      "name": "泸溪河",
+      "price": "65.8-328元",
+      "image": "/images/nianhuo/lxh.png",
+      "detail": "lxh"
+    },
+    
+
+
+    {
+      "brandId": "nianhuo",
+      "name": "三胖蛋",
+      "price": "108-218型",
+      "image": "/images/nianhuo/spd.png",
+      "detail": "df"
+    },
+    {
+      "brandId": "nianhuo",
       "name": "华美",
-      "price": "58-258元",
-      "image": "/images/yuebing/hm.png",
-      "detail": "hm"
-    },
-     
-
-    {
-      "brandId": "dazhaxie",
-      "name": "蟹状元",
-      "price": "468-5688型",
-      "image": "/images/dazhaxie/xzy.png",
-      "detail": "xzy"
-    },
-    {
-      "brandId": "dazhaxie",
-      "name": "蟹太太",
-      "price": "499-2989型",
-      "image": "/images/dazhaxie/xtt.png",
-      "detail": "xtt"
+      "price": "48-138元",
+      "image": "/images/nianhuo/hmls.png",
+      "detail": "hmls"
     },
 
     {
-      "brandId": "dazhaxie",
-      "name": "蟹兴阁",
-      "price": "588-6888型",
-      "image": "/images/dazhaxie/xxg.png",
-      "detail": "xxg"
+      "brandId": "nianhuo",
+      "name": "紫禁城文创",
+      "price": "108-218型",
+      "image": "/images/nianhuo/zjc.png",
+      "detail": "zjc"
     },
 
     {
-      "brandId": "dazhaxie",
-      "name": "阳澄湖牌",
-      "price": "588-6888型",
-      "image": "/images/dazhaxie/ychp.png",
-      "detail": "ychp"
+      "brandId": "nianhuo",
+      "name": "宫美画院",
+      "price": "38-198型",
+      "image": "/images/nianhuo/gm.png",
+      "detail": "gm"
     },
-    {
-      "brandId": "dazhaxie",
-      "name": "蟹满堂",
-      "price": "498-5888型",
-      "image": "/images/dazhaxie/xmt.png",
-      "detail": "xmt"
-    },
-    {
-      "brandId": "dazhaxie",
-      "name": "阳澄好记",
-      "price": "598-3988型",
-      "image": "/images/dazhaxie/ychj.png",
-      "detail": "ychj"
-    },
-    {
-      "brandId": "dazhaxie",
-      "name": "鲜品屋",
-      "price": "599-4999型",
-      "image": "/images/dazhaxie/xpw2.png",
-      "detail": "xpw2"
-    },
+
+
+
+
+
+
 
 
     {
@@ -550,10 +482,32 @@
     },
     {
       "brandId": "jgls",
+      "name": "如水",
+      "price": "89-499元",
+      "image": "/images/jgls/rs.png",
+      "detail": "rs"
+    },
+
+    {
+      "brandId": "jgls",
       "name": "三只松鼠",
-      "price": "88-428元",
+      "price": "78-199元",
       "image": "/images/jgls/szss2.png",
       "detail": "szss2"
+    },
+    {
+      "brandId": "jgls",
+      "name": "百草味",
+      "price": "66-398元",
+      "image": "/images/jgls/bcw.png",
+      "detail": "bcw"
+    },
+    {
+      "brandId": "jgls",
+      "name": "洽洽",
+      "price": "93-228元",
+      "image": "/images/jgls/qq.png",
+      "detail": "qq"
     },
     {
       "brandId": "jgls",
@@ -577,13 +531,7 @@
       "detail": "wxl"
     },
     
-    {
-      "brandId": "jgls",
-      "name": "乐品上海",
-      "price": "268-799元",
-      "image": "/images/jgls/lpsh.png",
-      "detail": "lpsh"
-    },
+  
     {
       "brandId": "jgls",
       "name": "周黑鸭",
@@ -598,6 +546,7 @@
       "image": "/images/jgls/zybwj.png",
       "detail": "zybwj"
     },
+    
     {
       "brandId": "shengxian",
       "name": "中粮万威客",
@@ -619,7 +568,13 @@
       "image": "/images/shengxian/jjk.png",
       "detail": "jjk"
     },
-    
+    {
+      "brandId": "shengxian",
+      "name": "查干湖胖头鱼",
+      "price": "298-1998元",
+      "image": "/images/shengxian/cgh.png",
+      "detail": "cgh"
+    },
     {
       "brandId": "shengxian",
       "name": "紫光园",
@@ -627,6 +582,7 @@
       "image": "/images/shengxian/zgy2.png",
       "detail": "zgy2"
     },
+    
     {
       "brandId": "shengxian",
       "name": "天福号",
@@ -663,13 +619,7 @@
       "detail": "zmhx"
     },
     
-    {
-      "brandId": "mmly",
-      "name": "防暑降温大礼包",
-      "price": "98-288元",
-      "image": "/images/mmly/fsjw.png",
-      "detail": "fsjw"
-    },
+    
     {
       "brandId": "mmly",
       "name": "中粮到身边",
@@ -690,6 +640,21 @@
       "price": "16.9-220元",
       "image": "/images/mmly/mm.png",
       "detail": "mm"
+    },
+    {
+      "brandId": "mmly",
+      "name": "天地粮人",
+      "price": "128-688元",
+      "image": "/images/mmly/tdlr.png",
+      "detail": "tdlr"
+    },
+
+    {
+      "brandId": "mmly",
+      "name": "海天",
+      "price": "26-138元",
+      "image": "/images/mmly/ht.png",
+      "detail": "ht"
     },
     {
       "brandId": "mmly",

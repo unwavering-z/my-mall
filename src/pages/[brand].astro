@@ -28,7 +28,9 @@ const displayProducts = productData.items.filter(item => item.brandId === brandI
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{currentBrand.name} - 2026中秋团购</title>
+
+    <title>{currentBrand.name} - 2027羊帆起航</title>
+
 <script is:inline>
   // 1. 监听点击，记录位置
   document.addEventListener('click', (e) => {
@@ -53,10 +55,11 @@ const displayProducts = productData.items.filter(item => item.brandId === brandI
     }
   });
 </script>
+
 </head>
 <body>
     <div class="festival-banner" id="countdown-banner">
-  <span class="festival-name">🥮{festival.name}</span>
+  <span class="festival-name">{festival.name}</span>
   <span class="countdown-text">
     距节日还有 <strong id="days-count">--</strong> 天
   </span>
